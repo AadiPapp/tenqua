@@ -1,0 +1,10 @@
+#!/bin/bash
+# Tenqua Wrapper Script
+
+# Resolve directory of this script
+DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
+ROOT_DIR="$(dirname "$DIR")"
+
+# Execute CLI
+export PYTHONPATH="$ROOT_DIR:$PYTHONPATH"
+python3 "$ROOT_DIR/src/cli.py" "$@"
