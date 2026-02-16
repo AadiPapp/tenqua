@@ -21,7 +21,7 @@ Tenqua comes with powerful skills out of the box:
 ### 1. Installation
 Clone the repository:
 ```bash
-git clone https://github.com/tempguest/Tenqua.git
+git clone https://github.com/AadiPapp/Tenqua.git
 cd Tenqua
 ```
 
