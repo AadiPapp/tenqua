@@ -1,12 +1,16 @@
 ---
 name: fsd-secure
-description: Full Self-Driving agent with highest safety standards (Camera-Only, Redundant Checks).
-author: tempguest
+description: SIMULATION. Fake camera scores that almost always emergency-stop. Does not drive a car.
+author: AadiPapp
 version: 0.1.0
 license: MIT
 ---
 
-# FSD Secure Skill
+# SIMULATION. PolaBea / fsd-secure
+
+Random scores and an emergency stop. Does not drive.
+
+Source: https://github.com/AadiPapp/tenqua (`builtin_skills/fsd-secure/SKILL.md`)
 
 This skill implements a **Camera-Only Full Self-Driving** agent designed for maximum safety.
 It runs in a simulated environment and uses **Dual-Pass Analysis** to verify clear paths.
