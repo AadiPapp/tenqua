@@ -1,50 +1,24 @@
-# Tenqua: The Open AI Agent Framework
+# Tenqua
 
-Tenqua is the open-source alternative to OpenClaw. It is designed to be **Local-First**, **Modular**, and **Secure**.
+Local skill runner. The built-in skills are labeled simulations. They do not decode a brain, drive a car, run a quantum computer, or optimize a Mac with a swarm.
 
-> "The best claw is the one you own." - Tenqua Manifesto
+Source: https://github.com/AadiPapp/tenqua
 
-## Features
-- **Local-First**: No cloud dependency. Your skills run on your machine.
-- **Secure Sandbox**: Skills are isolated (v0.1 implements process isolation).
-- **Compatible**: Supports standard `SKILL.md` metadata format.
+## Simulations
 
-## Built-in Skills
-Tenqua comes with powerful skills out of the box:
-1.  **Mac Cleanup**: `tenqua run cleanup`
-2.  **Secure Android Transfer**: `tenqua run android`
-3.  **Optical Quantum Kernel**: `tenqua run optical`
-4.  **Space Autonomy**: `tenqua run autonomy`
+ClawHub names, mapped to this repo:
 
-## Quick Start
+1. NeuralEntropy / neuralink-decoder — synthetic spikes. `python3 builtin_skills/neuralink-decoder/scripts/decoder.py`
+2. PolaBea / fsd-secure — emergency-stop loop. `python3 builtin_skills/fsd-secure/scripts/fsd_agent.py`
+3. optical-quantum-skill — numeric kernel. `python3 builtin_skills/optical-quantum/scripts/optical_kernel.py 1,0,0 0,1,0`
+4. space-autonomy — terrain label. `./bin/tenqua run autonomy 0.1,0.1,0.1`
+5. MacPowerTools / mac-cleanup — local cleanup script, not CoreML. `./bin/tenqua run cleanup`
+6. WaveletWorldModel — Haar step. `python3 builtin_skills/wavelet-worldmodel/scripts/wavelet.py 1,3,2,0`
 
-### 1. Installation
-Clone the repository:
+## Run
+
 ```bash
-git clone https://github.com/AadiPapp/Tenqua.git
-cd Tenqua
-```
-
-### 2. Usage
-List available skills:
-```bash
+git clone https://github.com/AadiPapp/tenqua.git
+cd tenqua
 ./bin/tenqua list
 ```
-
-Run a specific skill:
-```bash
-# Run the Space Autonomy agent
-./bin/tenqua run autonomy "0.1,0.1,0.1"
-
-# Run the Mac Cleanup (dry-run)
-./bin/tenqua run cleanup
-```
-
-## Contributing
-We welcome contributions!
-1.  Fork the repo.
-2.  Create a new skill in `builtin_skills/` or `src/skills/`.
-3.  Submit a Pull Request.
-
-## License
-MIT License

@@ -1,12 +1,16 @@
 ---
 name: space-autonomy-quantum
-description: Autonomous space navigation agent using optical quantum kernels for terrain classification.
-author: tempguest
+description: SIMULATION. Terrain labels from a numeric kernel. Not a spacecraft.
+author: AadiPapp
 version: 0.1.0
 license: MIT
 ---
 
-# Space Autonomy Quantum Skill
+# SIMULATION. space-autonomy-skill
+
+Labels a sensor vector and may enter safe mode. Not a spacecraft.
+
+Source: https://github.com/AadiPapp/tenqua (`builtin_skills/space-autonomy/SKILL.md`)
 
 This skill simulates an autonomous agent for space exploration that uses **Optical Quantum Kernels** to classify terrain.
 It emphasizes **highest safety** by implementing strict confidence thresholds. If the quantum classifier is uncertain, the agent triggers a failsafe "SAFE MODE".

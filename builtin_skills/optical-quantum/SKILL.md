@@ -1,12 +1,16 @@
 ---
 name: optical-quantum-kernel
-description: Simulates a quantum kernel using optical fiber storage and linear optics.
-author: tempguest
+description: SIMULATION. Bounded numeric kernel over vectors. Not a quantum computer.
+author: AadiPapp
 version: 0.1.0
 license: MIT
 ---
 
-# Optical Quantum Kernel Skill
+# SIMULATION. optical-quantum-skill
+
+Numeric kernel over two vectors, capped at 8 modes. Not a photonic computer.
+
+Source: https://github.com/AadiPapp/tenqua (`builtin_skills/optical-quantum/SKILL.md`)
 
 This skill simulates a photonic quantum computer that uses optical fibers for storage and linear optics for computation.
 It calculates the quantum kernel (similarity) between two data vectors by encoding them into optical phases, passing them through simulated fibers (with loss), and interfering them.
